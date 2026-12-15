@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Claves y configuración privada
+local.properties
+google-services.json
+*.jks
+*.keystore

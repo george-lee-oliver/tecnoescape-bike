@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema de la app (modo oscuro del sistema): mismo aspecto rojo y negro -->
+    <style name="Base.Theme.TecnoescapeBike" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rojo_tecno</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/rojo_tecno</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="materialButtonStyle">@style/BotonTecno</item>
+    </style>
+</resources>

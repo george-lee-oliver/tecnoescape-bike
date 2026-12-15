@@ -1,0 +1,3 @@
+# Añade estas dos líneas a tu local.properties (Android Studio lo crea solo)
+MAPS_API_KEY=tu_clave_de_google_maps
+FACEBOOK_CLIENT_TOKEN=tu_token_de_cliente_de_facebook

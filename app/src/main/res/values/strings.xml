@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">TecnoescapeBike</string>
+    <string name="facebook_app_id">910256958765667</string>
+    <string name="fb_login_protocol_scheme">fb910256958765667</string>
+
+    <string-array name="categorias">
+        <item>Cascos</item>
+        <item>Chaquetas</item>
+        <item>Guantes</item>
+        <item>Pantalones</item>
+        <item>Lubricantes</item>
+        <item>Repuestos</item>
+        <item>Outlet</item>
+        <item>Black Friday</item>
+    </string-array>
+
+    <string-array name="motivos">
+        <item>Talla incorrecta</item>
+        <item>Producto defectuoso</item>
+        <item>No es lo que esperaba</item>
+        <item>Ha llegado dañado</item>
+        <item>Otro motivo</item>
+    </string-array>
+</resources>
